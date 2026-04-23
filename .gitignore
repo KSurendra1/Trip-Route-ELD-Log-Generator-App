@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# SQLite
+db.sqlite3
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
